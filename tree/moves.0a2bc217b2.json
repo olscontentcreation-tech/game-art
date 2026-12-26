@@ -1,0 +1,1 @@
+{"bones": ["Core", "Loin", "Mid", "Chest", "Neck", "Skull", "BladeR", "FArmR", "FForeR", "FPawR", "BladeL", "FArmL", "FForeL", "FPawL", "ThighL", "ShankL", "HockL", "HPawL", "ThighR", "ShankR", "HockR", "HPawR", "Tail0", "Tail1", "Tail2", "Tail3", "Tail4", "Tail5", "Tail6"], "stride": 0.7312, "clips": {"idle": [0, 120], "walk": [120, 24], "pounce": [144, 81], "roar": [225, 54]}}
